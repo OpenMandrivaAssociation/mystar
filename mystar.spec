@@ -1,7 +1,7 @@
 Summary:	A 802.1x auth client for Ruijie
 Name:		mystar
 Version:	2.56
-Release:	8
+Release:	9
 License:	GPLv2+
 Group:		System/Servers
 Url:		https://gf.cs.hit.edu.cn/projects/mystar/
@@ -26,8 +26,8 @@ mystar is a 802.1x auth client for Rujie and other compatible network.
 
 %prep
 %setup -q -n %{name}_for_%{version}
-%patch0 -p0
-%patch1 -p0
+%patch 0 -p0
+%patch 1 -p0
 
 %build
 make Flags="%{optflags}"
